@@ -1,0 +1,11 @@
+FoodID,FoodName,Category,Calories,Price
+1,Rice,Grains,130,40
+2,Apple,Fruit,52,20
+3,Milk,Dairy,60,30
+4,Chicken Breast,Meat,165,120
+5,Broccoli,Vegetable,34,25
+6,Egg,Protein,78,8
+7,Banana,Fruit,89,10
+8,Bread,Bakery,265,35
+9,Paneer,Dairy,265,90
+10,Fish,Seafood,206,180
